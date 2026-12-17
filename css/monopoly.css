@@ -171,3 +171,15 @@ html {
     background-color: white;
     overflow: auto;
 }
+.navigation .resume-link {
+    background-color: #d71920;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.navigation .resume-link:hover {
+    background-color: #a81218;
+    color: white;
+}
